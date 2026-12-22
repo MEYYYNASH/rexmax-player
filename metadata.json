@@ -1,0 +1,6 @@
+{
+  "name": "REX MAX",
+  "description": "Installable mobile video streaming PWA with YouTube discovery, official embedded playback, native MP4/HLS direct link player, and local on-device library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
